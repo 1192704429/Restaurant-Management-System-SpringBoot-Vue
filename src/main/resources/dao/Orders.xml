@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.food.api.dao.OrdersDao">
+
+    <select id="findList" parameterType="com.food.api.dto.OrdersDTO" resultType="com.food.api.dto.OrdersDTO">
+        select
+        orders.*,
+        board.board_name,
+        users.nick_name,
+        driver.driver_name
+        from orders orders
+        left join board board on orders.board_id = board.id
+		left join users users on orders.user_id = users.id
+		left join driver driver on orders.drive_id = driver.id
+        <where>
+            <if test="id != null and id != ''">and orders.id = #{id}</if>
+            <if test="orderNo != null and orderNo != ''">and orders.order_no = #{orderNo}</if>
+            <if test="userId != null and userId != ''">and orders.user_id = #{userId}</if>
+            <if test="totalPrice != null and totalPrice != ''">and orders.total_price = #{totalPrice}</if>
+            <if test="address != null and address != ''">and orders.address = #{address}</if>
+            <if test="phone != null and phone != ''">and orders.phone = #{phone}</if>
+            <if test="orderType != null">and orders.order_type = #{orderType}</if>
+            <if test="driveId != null and driveId != ''">and orders.drive_id = #{driveId}</if>
+            <if test="orderStatus != null">and orders.order_status = #{orderStatus}</if>
+            <if test="createTime != null and createTime != ''">and orders.create_time = #{createTime}</if>
+            <if test="remark != null and remark != ''">and orders.remark = #{remark}</if>
+            <if test="boardId != null and boardId != ''">and orders.board_id = #{boardId}</if>
+            <if test="comment != null and comment != ''">and orders.comment = #{comment}</if>
+            <if test="reply != null and reply != ''">and orders.reply = #{reply}</if>
+            <if test="boardName != null and boardName != ''">and board.board_name like concat('%',#{boardName},'%')</if>
+            <if test="nickName != null and nickName != ''">and users.nick_name like concat('%',#{nickName},'%')</if>
+            <if test="driverName != null and driverName != ''">and driver.driver_name like concat('%',#{driverName},'%')</if>
+        </where>
+        order by id desc
+        <if test="current != null and pageSize != null">
+            limit #{current},#{pageSize}
+        </if>
+    </select>
+
+    <select id="findPageCount" parameterType="com.food.api.dto.OrdersDTO" resultType="java.lang.Integer">
+        select count(*) from orders orders
+        left join board board on orders.board_id = board.id
+		left join users users on orders.user_id = users.id
+		left join driver driver on orders.drive_id = driver.id
+        <where>
+            <if test="id != null and id != ''">and orders.id = #{id}</if>
+            <if test="orderNo != null and orderNo != ''">and orders.order_no = #{orderNo}</if>
+            <if test="userId != null and userId != ''">and orders.user_id = #{userId}</if>
+            <if test="totalPrice != null and totalPrice != ''">and orders.total_price = #{totalPrice}</if>
+            <if test="address != null and address != ''">and orders.address = #{address}</if>
+            <if test="phone != null and phone != ''">and orders.phone = #{phone}</if>
+            <if test="orderType != null and orderType != ''">and orders.order_type = #{orderType}</if>
+            <if test="driveId != null and driveId != ''">and orders.drive_id = #{driveId}</if>
+            <if test="orderStatus != null and orderStatus != ''">and orders.order_status = #{orderStatus}</if>
+            <if test="createTime != null and createTime != ''">and orders.create_time = #{createTime}</if>
+            <if test="remark != null and remark != ''">and orders.remark = #{remark}</if>
+            <if test="boardId != null and boardId != ''">and orders.board_id = #{boardId}</if>
+            <if test="comment != null and comment != ''">and orders.comment = #{comment}</if>
+            <if test="reply != null and reply != ''">and orders.reply = #{reply}</if>
+            <if test="boardName != null and boardName != ''">and board.board_name like concat('%',#{boardName},'%')</if>
+            <if test="nickName != null and nickName != ''">and users.nick_name like concat('%',#{nickName},'%')</if>
+            <if test="driverName != null and driverName != ''">and driver.driver_name like concat('%',#{driverName},'%')</if>
+        </where>
+    </select>
+
+</mapper>

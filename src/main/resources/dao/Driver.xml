@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.food.api.dao.DriverDao">
+
+    <select id="findList" parameterType="com.food.api.dto.DriverDTO" resultType="com.food.api.dto.DriverDTO">
+        select
+        driver.*
+        from driver driver
+        <where>
+            <if test="id != null and id != ''">and driver.id = #{id}</if>
+            <if test="driverName != null and driverName != ''">and driver.driver_name like concat('%',#{driverName},'%')</if>
+            <if test="driverSex != null and driverSex != ''">and driver.driver_sex = #{driverSex}</if>
+            <if test="driverAge != null and driverAge != ''">and driver.driver_age = #{driverAge}</if>
+            <if test="driverTel != null and driverTel != ''">and driver.driver_tel = #{driverTel}</if>
+            <if test="driverAccount != null and driverAccount != ''">and driver.driver_account = #{driverAccount}</if>
+            <if test="driverPassword != null and driverPassword != ''">and driver.driver_password = #{driverPassword}</if>
+            <if test="driverImg != null and driverImg != ''">and driver.driver_img = #{driverImg}</if>
+            <if test="createTime != null and createTime != ''">and driver.create_time = #{createTime}</if>
+        </where>
+        <if test="current != null and pageSize != null">
+            limit #{current},#{pageSize}
+        </if>
+    </select>
+
+    <select id="findPageCount" parameterType="com.food.api.dto.DriverDTO" resultType="java.lang.Integer">
+        select count(*) from driver driver
+        <where>
+            <if test="id != null and id != ''">and driver.id = #{id}</if>
+            <if test="driverName != null and driverName != ''">and driver.driver_name like concat('%',#{driverName},'%')</if>
+            <if test="driverSex != null and driverSex != ''">and driver.driver_sex = #{driverSex}</if>
+            <if test="driverAge != null and driverAge != ''">and driver.driver_age = #{driverAge}</if>
+            <if test="driverTel != null and driverTel != ''">and driver.driver_tel = #{driverTel}</if>
+            <if test="driverAccount != null and driverAccount != ''">and driver.driver_account = #{driverAccount}</if>
+            <if test="driverPassword != null and driverPassword != ''">and driver.driver_password = #{driverPassword}</if>
+            <if test="driverImg != null and driverImg != ''">and driver.driver_img = #{driverImg}</if>
+            <if test="createTime != null and createTime != ''">and driver.create_time = #{createTime}</if>
+        </where>
+    </select>
+
+</mapper>

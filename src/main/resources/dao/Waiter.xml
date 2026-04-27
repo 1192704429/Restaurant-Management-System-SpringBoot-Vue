@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.food.api.dao.WaiterDao">
+
+    <select id="findList" parameterType="com.food.api.dto.WaiterDTO" resultType="com.food.api.dto.WaiterDTO">
+        select
+        waiter.*
+        from waiter waiter
+        <where>
+            <if test="id != null and id != ''">and waiter.id = #{id}</if>
+            <if test="waiterName != null and waiterName != ''">and waiter.waiter_name like concat('%',#{waiterName},'%')</if>
+            <if test="waiterSex != null and waiterSex != ''">and waiter.waiter_sex = #{waiterSex}</if>
+            <if test="waiterAge != null and waiterAge != ''">and waiter.waiter_age = #{waiterAge}</if>
+            <if test="waiterTel != null and waiterTel != ''">and waiter.waiter_tel like concat('%',#{waiterTel},'%')</if>
+            <if test="waiterAccount != null and waiterAccount != ''">and waiter.waiter_account = #{waiterAccount}</if>
+            <if test="waiterPassword != null and waiterPassword != ''">and waiter.waiter_password = #{waiterPassword}</if>
+            <if test="waiterImg != null and waiterImg != ''">and waiter.waiter_img = #{waiterImg}</if>
+            <if test="createTime != null and createTime != ''">and waiter.create_time = #{createTime}</if>
+        </where>
+        <if test="current != null and pageSize != null">
+            limit #{current},#{pageSize}
+        </if>
+    </select>
+
+    <select id="findPageCount" parameterType="com.food.api.dto.WaiterDTO" resultType="java.lang.Integer">
+        select count(*) from waiter waiter
+        <where>
+            <if test="id != null and id != ''">and waiter.id = #{id}</if>
+            <if test="waiterName != null and waiterName != ''">and waiter.waiter_name like concat('%',#{waiterName},'%')</if>
+            <if test="waiterSex != null and waiterSex != ''">and waiter.waiter_sex = #{waiterSex}</if>
+            <if test="waiterAge != null and waiterAge != ''">and waiter.waiter_age = #{waiterAge}</if>
+            <if test="waiterTel != null and waiterTel != ''">and waiter.waiter_tel like concat('%',#{waiterTel},'%')</if>
+            <if test="waiterAccount != null and waiterAccount != ''">and waiter.waiter_account = #{waiterAccount}</if>
+            <if test="waiterPassword != null and waiterPassword != ''">and waiter.waiter_password = #{waiterPassword}</if>
+            <if test="waiterImg != null and waiterImg != ''">and waiter.waiter_img = #{waiterImg}</if>
+            <if test="createTime != null and createTime != ''">and waiter.create_time = #{createTime}</if>
+        </where>
+    </select>
+
+</mapper>

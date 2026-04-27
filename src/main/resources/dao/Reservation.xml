@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.food.api.dao.ReservationDao">
+
+    <select id="findList" parameterType="com.food.api.dto.ReservationDTO" resultType="com.food.api.dto.ReservationDTO">
+        select
+        reservation.*,
+        users.nick_name,
+        users.tel,
+        board.board_name
+        from reservation reservation
+        left join users users on reservation.user_id = users.id
+		left join board board on reservation.board_id = board.id
+        <where>
+            <if test="id != null and id != ''">and reservation.id = #{id}</if>
+            <if test="userId != null and userId != ''">and reservation.user_id = #{userId}</if>
+            <if test="subTime != null and subTime != ''">and reservation.sub_time = #{subTime}</if>
+            <if test="boardId != null and boardId != ''">and reservation.board_id = #{boardId}</if>
+            <if test="status != null and status != ''">and reservation.status = #{status}</if>
+            <if test="createTime != null and createTime != ''">and reservation.create_time = #{createTime}</if>
+            <if test="nickName != null and nickName != ''">and users.nick_name like concat('%',#{nickName},'%')</if>
+            <if test="tel != null and tel != ''">and users.tel like concat('%',#{tel},'%')</if>
+            <if test="boardName != null and boardName != ''">and board.board_name like concat('%',#{boardName},'%')</if>
+        </where>
+        <if test="current != null and pageSize != null">
+            limit #{current},#{pageSize}
+        </if>
+    </select>
+
+    <select id="findPageCount" parameterType="com.food.api.dto.ReservationDTO" resultType="java.lang.Integer">
+        select count(*) from reservation reservation
+        left join users users on reservation.user_id = users.id
+		left join board board on reservation.board_id = board.id
+        <where>
+            <if test="id != null and id != ''">and reservation.id = #{id}</if>
+            <if test="userId != null and userId != ''">and reservation.user_id = #{userId}</if>
+            <if test="subTime != null and subTime != ''">and reservation.sub_time = #{subTime}</if>
+            <if test="boardId != null and boardId != ''">and reservation.board_id = #{boardId}</if>
+            <if test="status != null and status != ''">and reservation.status = #{status}</if>
+            <if test="createTime != null and createTime != ''">and reservation.create_time = #{createTime}</if>
+            <if test="nickName != null and nickName != ''">and users.nick_name like concat('%',#{nickName},'%')</if>
+            <if test="tel != null and tel != ''">and users.tel like concat('%',#{tel},'%')</if>
+            <if test="boardName != null and boardName != ''">and board.board_name like concat('%',#{boardName},'%')</if>
+        </where>
+    </select>
+
+</mapper>

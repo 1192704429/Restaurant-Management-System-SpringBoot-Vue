@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.food.api.dao.BoardDao">
+
+    <select id="findList" parameterType="com.food.api.dto.BoardDTO" resultType="com.food.api.dto.BoardDTO">
+        select
+        board.*
+        from board board
+        <where>
+            <if test="id != null and id != ''">and board.id = #{id}</if>
+            <if test="boardName != null and boardName != ''">and board.board_name like concat('%',#{boardName},'%')</if>
+            <if test="boardPeople != null and boardPeople != ''">and board.board_people = #{boardPeople}</if>
+            <if test="status != null and status != ''">and board.status = #{status}</if>
+            <if test="createTime != null and createTime != ''">and board.create_time = #{createTime}</if>
+            <if test="info != null and info != ''">and board.info = #{info}</if>
+        </where>
+        <if test="current != null and pageSize != null">
+            limit #{current},#{pageSize}
+        </if>
+    </select>
+
+    <select id="findPageCount" parameterType="com.food.api.dto.BoardDTO" resultType="java.lang.Integer">
+        select count(*) from board board
+        <where>
+            <if test="id != null and id != ''">and board.id = #{id}</if>
+            <if test="boardName != null and boardName != ''">and board.board_name like concat('%',#{boardName},'%')</if>
+            <if test="boardPeople != null and boardPeople != ''">and board.board_people = #{boardPeople}</if>
+            <if test="status != null and status != ''">and board.status = #{status}</if>
+            <if test="createTime != null and createTime != ''">and board.create_time = #{createTime}</if>
+            <if test="info != null and info != ''">and board.info = #{info}</if>
+        </where>
+    </select>
+
+</mapper>
