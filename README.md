@@ -20,7 +20,7 @@
 | 用户 | 用户端 |
 
 
-![功能模块图](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/azhou_promotion/img/module_structure/func_module_5334a1c1b0764fc898414cf332a5d2fb.png)
+![功能模块图](docs/images/01-func-module.png)
 
 
 ## 三、技术栈说明
@@ -57,47 +57,47 @@
 
 登录页：管理员输入账号密码登录西餐厅后台
 
-![登录页：管理员输入账号密码登录西餐厅后台](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/876d426b-6ab6-40fd-8147-46b3a6032140.jpg)
+![登录页：管理员输入账号密码登录西餐厅后台](docs/images/02-deng-lu.png)
 
 首页：展示餐厅销售相关统计信息
 
-![首页：展示餐厅销售相关统计信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/406baf4d-c069-4de2-897f-5c212e79bac0.jpg)
+![首页：展示餐厅销售相关统计信息](docs/images/03-shou-ye.png)
 
 菜品管理页：管理员管理菜品信息，可进行增删改上下架操作
 
-![菜品管理页：管理员管理菜品信息，可进行增删改上下架操作](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/62fb93e7-d5b1-4dad-850a-6a2de54db588.jpg)
+![菜品管理页：管理员管理菜品信息，可进行增删改上下架操作](docs/images/04-cai-pin-guan-li.png)
 
 菜品分类管理：管理菜品分类，支持增删改查操作
 
-![菜品分类管理：管理菜品分类，支持增删改查操作](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/227145ff-0a34-4cc7-8f9f-9d5d2fa460b4.jpg)
+![菜品分类管理：管理菜品分类，支持增删改查操作](docs/images/05-cai-pin-fen-lei-guan-li.png)
 
 菜品管理：修改菜品牛肉清汤的相关信息
 
-![菜品管理：修改菜品牛肉清汤的相关信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/3725d305-d754-4db7-81a2-de466040716e.jpg)
+![菜品管理：修改菜品牛肉清汤的相关信息](docs/images/06-cai-pin-guan-li.png)
 
 餐桌管理：管理员对系统内的餐桌信息进行查看管理
 
-![餐桌管理：管理员对系统内的餐桌信息进行查看管理](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/313fe78b-d8a6-476a-85f4-d13fce3332a3.jpg)
+![餐桌管理：管理员对系统内的餐桌信息进行查看管理](docs/images/07-can-zhuo-guan-li.png)
 
 服务员管理：展示服务员列表，支持搜索增删改操作
 
-![服务员管理：展示服务员列表，支持搜索增删改操作](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/302e215b-5c67-4d4d-84cd-9038e3317f42.jpg)
+![服务员管理：展示服务员列表，支持搜索增删改操作](docs/images/08-fu-wu-yuan-guan-li.png)
 
 订单管理页：管理员查看并管理在线西餐厅的订单
 
-![订单管理页：管理员查看并管理在线西餐厅的订单](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/32bab470-0ed8-4322-8f8a-a8d70518e205.jpg)
+![订单管理页：管理员查看并管理在线西餐厅的订单](docs/images/09-ding-dan-guan-li.png)
 
 预约管理页：查看并管理用户的餐厅预约信息
 
-![预约管理页：查看并管理用户的餐厅预约信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/2e946ecb-9cb0-45dd-8f50-9510fd4995b2.jpg)
+![预约管理页：查看并管理用户的餐厅预约信息](docs/images/10-yu-yue-guan-li.png)
 
 预约管理页：展示并管理用户的餐桌预约信息
 
-![预约管理页：展示并管理用户的餐桌预约信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/e13c84f0-5b23-40e6-81ca-a92b49dc0f02.jpg)
+![预约管理页：展示并管理用户的餐桌预约信息](docs/images/11-yu-yue-guan-li.png)
 
 评论管理页：管理用户的菜品评价，支持搜索、修改与删除
 
-![评论管理页：管理用户的菜品评价，支持搜索、修改与删除](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/1733b4d9-23b0-430f-81f1-7a815390216d.jpg)
+![评论管理页：管理用户的菜品评价，支持搜索、修改与删除](docs/images/12-ping-lun-guan-li.png)
 
 
 ###### 服务员端
@@ -117,47 +117,47 @@
 
 登录页：管理员输入账号密码登录西餐厅后台
 
-![登录页：管理员输入账号密码登录西餐厅后台](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/876d426b-6ab6-40fd-8147-46b3a6032140.jpg)
+![登录页：管理员输入账号密码登录西餐厅后台](docs/images/02-deng-lu.png)
 
 首页：展示餐厅销售相关统计信息
 
-![首页：展示餐厅销售相关统计信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/406baf4d-c069-4de2-897f-5c212e79bac0.jpg)
+![首页：展示餐厅销售相关统计信息](docs/images/03-shou-ye.png)
 
 菜品管理页：管理员管理菜品信息，可进行增删改上下架操作
 
-![菜品管理页：管理员管理菜品信息，可进行增删改上下架操作](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/62fb93e7-d5b1-4dad-850a-6a2de54db588.jpg)
+![菜品管理页：管理员管理菜品信息，可进行增删改上下架操作](docs/images/04-cai-pin-guan-li.png)
 
 菜品分类管理：管理菜品分类，支持增删改查操作
 
-![菜品分类管理：管理菜品分类，支持增删改查操作](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/227145ff-0a34-4cc7-8f9f-9d5d2fa460b4.jpg)
+![菜品分类管理：管理菜品分类，支持增删改查操作](docs/images/05-cai-pin-fen-lei-guan-li.png)
 
 菜品管理：修改菜品牛肉清汤的相关信息
 
-![菜品管理：修改菜品牛肉清汤的相关信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/3725d305-d754-4db7-81a2-de466040716e.jpg)
+![菜品管理：修改菜品牛肉清汤的相关信息](docs/images/06-cai-pin-guan-li.png)
 
 餐桌管理：管理员对系统内的餐桌信息进行查看管理
 
-![餐桌管理：管理员对系统内的餐桌信息进行查看管理](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/313fe78b-d8a6-476a-85f4-d13fce3332a3.jpg)
+![餐桌管理：管理员对系统内的餐桌信息进行查看管理](docs/images/07-can-zhuo-guan-li.png)
 
 服务员管理：展示服务员列表，支持搜索增删改操作
 
-![服务员管理：展示服务员列表，支持搜索增删改操作](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/302e215b-5c67-4d4d-84cd-9038e3317f42.jpg)
+![服务员管理：展示服务员列表，支持搜索增删改操作](docs/images/08-fu-wu-yuan-guan-li.png)
 
 订单管理页：管理员查看并管理在线西餐厅的订单
 
-![订单管理页：管理员查看并管理在线西餐厅的订单](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/32bab470-0ed8-4322-8f8a-a8d70518e205.jpg)
+![订单管理页：管理员查看并管理在线西餐厅的订单](docs/images/09-ding-dan-guan-li.png)
 
 预约管理页：查看并管理用户的餐厅预约信息
 
-![预约管理页：查看并管理用户的餐厅预约信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/2e946ecb-9cb0-45dd-8f50-9510fd4995b2.jpg)
+![预约管理页：查看并管理用户的餐厅预约信息](docs/images/10-yu-yue-guan-li.png)
 
 预约管理页：展示并管理用户的餐桌预约信息
 
-![预约管理页：展示并管理用户的餐桌预约信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/e13c84f0-5b23-40e6-81ca-a92b49dc0f02.jpg)
+![预约管理页：展示并管理用户的餐桌预约信息](docs/images/11-yu-yue-guan-li.png)
 
 评论管理页：管理用户的菜品评价，支持搜索、修改与删除
 
-![评论管理页：管理用户的菜品评价，支持搜索、修改与删除](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/1733b4d9-23b0-430f-81f1-7a815390216d.jpg)
+![评论管理页：管理用户的菜品评价，支持搜索、修改与删除](docs/images/12-ping-lun-guan-li.png)
 
 
 ###### 用户端
@@ -180,51 +180,51 @@
 
 注册页：填写信息，完成在线西餐厅用户账号注册
 
-![注册页：填写信息，完成在线西餐厅用户账号注册](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/159c65a6-78a2-4d4e-8f24-8f66fdaeed2d.jpg)
+![注册页：填写信息，完成在线西餐厅用户账号注册](docs/images/13-zhu-ce.png)
 
 登录页：用户登录静谧在线西餐厅的个人账号
 
-![登录页：用户登录静谧在线西餐厅的个人账号](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/e0de96c3-eb1c-4975-8876-b6ef1d8d4413.jpg)
+![登录页：用户登录静谧在线西餐厅的个人账号](docs/images/14-deng-lu.png)
 
 首页：展示品牌信息，推荐上新餐品供用户选购
 
-![首页：展示品牌信息，推荐上新餐品供用户选购](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/f8a0112b-429d-468c-8f64-dcdbc85fe591.jpg)
+![首页：展示品牌信息，推荐上新餐品供用户选购](docs/images/15-shou-ye.png)
 
 菜品列表页：展示可点菜品，支持分类和关键字搜索查询
 
-![菜品列表页：展示可点菜品，支持分类和关键字搜索查询](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/6cf0bd15-0898-4e8a-8a73-e1c41109756d.jpg)
+![菜品列表页：展示可点菜品，支持分类和关键字搜索查询](docs/images/16-cai-pin-lie-biao.png)
 
 菜品详情页：展示菜品信息，用户可查看发表评论
 
-![菜品详情页：展示菜品信息，用户可查看发表评论](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/97f99695-13fc-4637-8c68-eca865ed2849.jpg)
+![菜品详情页：展示菜品信息，用户可查看发表评论](docs/images/17-cai-pin-xiang-qing.png)
 
 详情页：展示菜品牛肉清汤的详细介绍与价格信息
 
-![详情页：展示菜品牛肉清汤的详细介绍与价格信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/e1fe2403-f986-402d-851e-82bfd33b1ef1.jpg)
+![详情页：展示菜品牛肉清汤的详细介绍与价格信息](docs/images/18-xiang-qing.png)
 
 购物车：展示已选商品，调整数量后可下单结算
 
-![购物车：展示已选商品，调整数量后可下单结算](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/61d05c55-76af-4102-85b8-de37f88d3723.jpg)
+![购物车：展示已选商品，调整数量后可下单结算](docs/images/19-gou-wu-che.png)
 
 支付页：用户完成点单后在此进行支付宝支付
 
-![支付页：用户完成点单后在此进行支付宝支付](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/c7099f44-94a6-4836-8f93-c302741b6ce0.jpg)
+![支付页：用户完成点单后在此进行支付宝支付](docs/images/20-zhi-fu.png)
 
 在线预定页：展示各餐桌状态，供用户选择预定餐桌
 
-![在线预定页：展示各餐桌状态，供用户选择预定餐桌](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/66ba0fde-b3a6-47fa-8a07-cdd3980ab42e.jpg)
+![在线预定页：展示各餐桌状态，供用户选择预定餐桌](docs/images/21-zai-xian-yu-ding.png)
 
 预约列表页：查看个人预约记录与预约状态
 
-![预约列表页：查看个人预约记录与预约状态](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/f1cf701f-db38-4cda-8c7f-82e2d0f787e8.jpg)
+![预约列表页：查看个人预约记录与预约状态](docs/images/22-yu-yue-lie-biao.png)
 
 历史订单页：查看个人历史订单，可对订单进行支付操作
 
-![历史订单页：查看个人历史订单，可对订单进行支付操作](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/09c6a5ac-0219-4d93-8d27-997e62fbe148.jpg)
+![历史订单页：查看个人历史订单，可对订单进行支付操作](docs/images/23-li-shi-ding-dan.png)
 
 个人信息页：修改个人头像、姓名、联系方式等个人信息
 
-![个人信息页：修改个人头像、姓名、联系方式等个人信息](https://code-graden-server-dev.oss-cn-beijing.aliyuncs.com/2026-04-27/f3457d1b-da4d-4dbc-853a-4290bdfa0d88.jpg)
+![个人信息页：修改个人头像、姓名、联系方式等个人信息](docs/images/24-ge-ren-xin-xi.png)
 
 
 ## 五、主要业务流程
